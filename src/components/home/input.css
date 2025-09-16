@@ -1,0 +1,20 @@
+.bminput{
+    min-height: 100vh;
+    background: linear-gradient(to left, rgba(139, 139, 139, 0.4), rgba(94, 83, 83, 0.4)), url(../images/bnimg2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+}
+h2{
+    color: rgb(5, 77, 77);
+    font-size: 40px;
+}
+label{
+    color: rgb(4, 92, 104);
+    font-size: 18px;
+
+}
+input{
+    height: 19px;
+    width: 150px;
+}
